@@ -1,0 +1,45 @@
+/* 1 col grid for phone */
+.grid-container {
+  grid-template-columns: 1fr;
+}
+
+/* page pad bit bigger */
+.page-container {
+  padding: 25px;
+}
+
+/* center goal & member stuff */
+.goal,
+.member,
+.primary-item {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* icons move down */
+.icon {
+  margin-right: 0;
+  margin-bottom: 10px;
+}
+
+/* timeline stack */
+.timeline-item {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* lil gap under circle */
+.circle {
+  margin-right: 0;
+  margin-bottom: 10px;
+}
+
+/* scope list go vert */
+.scopes {
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+  gap: 15px;
+}

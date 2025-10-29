@@ -1,0 +1,69 @@
+/* main page space */
+.page-container {
+  padding: 15px;
+}
+
+/* single col grid for phone */
+.grid-container {
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+/* small card pad */
+.card {
+  padding: 15px;
+}
+
+/* goal and member boxes go stack */
+.goal,
+.member,
+.primary-item {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* icon pos for mobile */
+.icon {
+  margin-right: 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* smaller title */
+h2 {
+  font-size: 18px;
+}
+
+/* even smaller sub title */
+h3 {
+  font-size: 12px;
+}
+
+/* text size down */
+p {
+  font-size: 10px;
+}
+
+/* timeline go vert */
+.timeline-item {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* lil circle size */
+.circle {
+  width: 26px;
+  height: 26px;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+/* scope part go stack too */
+.scopes {
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+  gap: 15px;
+}

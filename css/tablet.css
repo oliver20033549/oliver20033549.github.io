@@ -1,0 +1,427 @@
+/*general settings*/
+h2 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: 45px;
+  font-weight: 200;
+}
+
+p {
+  font-size: 15px;
+}
+
+/*banner name*/
+.bannerText {
+  position: absolute;
+  color: rgb(255, 255, 255);
+  font-size: 12px;
+  height: 1000px;
+  width: 100%;
+  text-align: center;
+  top: 90px;
+  pointer-events: none;
+}
+
+/*navigation*/
+.my-nav {
+  height: 70px;
+  background-color: #ffffff;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 50px;
+}
+
+/*navigation left and right*/
+.L,
+.R {
+  display: flex;
+}
+
+/*navigation links*/
+.my-nav a {
+  text-transform: uppercase;
+  width: 150px;
+  border-left: solid;
+  border-right: solid;
+  border-color: #f3f3f3;
+  float: left;
+  color: #000000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a i {
+  color: rgb(91, 149, 255);
+}
+
+.navText {
+  transform: translateY(-16px);
+  font-weight: 400;
+  font-size: 30px;
+  color: #2f2f2f;
+}
+
+.navSub {
+  transform: translateY(-38px);
+  font-weight: 400;
+  font-size: 13px;
+  text-align: center;
+  color: #adadad;
+}
+
+/*navigation image*/
+.navImgContainer {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10000;
+  display: block;
+  margin: 0, 120px;
+}
+
+.my-nav-space {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.navImg {
+  display: none;
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  margin: 0, 150px;
+  border: 10px solid white;
+  box-shadow: 0 0 6px 1px rgba(0, 0, 0, 0.111);
+  position: relative;
+  top: -20px;
+}
+
+/*start of pages*/
+.Pages {
+  line-height: 1.7;
+  display: grid;
+  font-weight: 300;
+  height: 320px;
+  grid-template-columns: 1fr 1fr;
+}
+/*space for page*/
+.Page-Space {
+  /*a little margin for space :)*/
+  margin-top: 23px;
+}
+
+.PageText {
+  /*page's text settings*/
+  font-size: 13px;
+  color: #595959;
+  width: 93%;
+}
+
+/*pages settings*/
+.Page2 {
+  padding-top: 10%;
+  padding-left: 15%;
+  padding-right: 5%;
+  line-height: 0.8;
+  background-color: #edebeb;
+}
+
+.Page1 {
+  padding-top: 10%;
+  padding-left: 15%;
+  padding-right: 10%;
+  background-color: #f7f7f7;
+}
+
+/*responsive part*/
+@media (max-width: 800px) {
+  .my-nav {
+    padding: 0 50px;
+  }
+}
+
+@media (max-width: 750px) {
+  .my-nav {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .my-nav {
+    padding: 0 30px;
+  }
+}
+
+@media (max-width: 650px) {
+  .my-nav {
+    padding: 0 10px;
+  }
+}
+
+/*settings for cards css grid displat*/
+.mycards {
+  display: grid;
+  justify-content: center;
+  transform: translateY(130px);
+  gap: 30px;
+  grid-template-columns: 300px 300px;
+  grid-template-rows: 200px, 1fr;
+}
+
+/*settings for card*/
+.mycard {
+  border: solid;
+  border-color: rgb(208, 208, 208);
+  padding-top: 25px;
+  padding-left: 25px;
+  padding-right: 14px;
+}
+
+/*achievments settings*/
+.achievements {
+  background-color: rgb(244, 244, 244);
+  padding: 20px 0 10px;
+  width: 100%;
+}
+
+.achievementContent {
+  display: grid;
+  justify-content: center;
+}
+
+.achievementTitle {
+  grid-column: 1;
+  justify-self: start;
+  margin-bottom: 20px;
+}
+
+.achievementGrid {
+  display: grid;
+  grid-template-columns: 300px 400px;
+  gap: 20px 0;
+  grid-column: 1;
+}
+
+.achievementGrid::after {
+  content: "";
+  position: absolute;
+  transform: translateY(220px);
+  width: 70%;
+  height: 1px;
+  background: #d6c08d;
+}
+
+.achievements h2 {
+  color: #575757;
+}
+
+/*certificates settings*/
+.cert-title {
+  text-transform: capitalize;
+  font-weight: 400;
+  color: #5a5a5a;
+  margin-bottom: 0px;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cert-text {
+  font-weight: 300;
+  color: #888888;
+  font-size: 14px;
+  margin-bottom: 0;
+  margin-top: 0;
+  padding: 0, 0;
+  line-height: 1.5;
+}
+
+.certImg {
+  width: 240px;
+  margin-bottom: 20px;
+}
+
+.certInform {
+  width: 340px;
+  padding-bottom: 42px;
+}
+
+/*yellow border next to the certificate*/
+.bLeft {
+  padding-left: 24px;
+  border-left: solid;
+  border-color: #d6c08d;
+}
+
+/*highlight for dates*/
+.myhighlight {
+  color: #ffffff;
+  background-color: #199cdb;
+  padding: 3px 10px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/*text for cards*/
+.mycard-text {
+  margin-top: 0;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: gray;
+}
+
+/*basic icon settings*/
+.icons {
+  margin: 0;
+  margin-top: 20px;
+  position: absolute;
+  color: #199cdb;
+
+  display: grid;
+  width: 240px;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+}
+
+.circleIcon {
+  margin-top: 20px;
+  position: absolute;
+
+  display: grid;
+  width: 240px;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+}
+
+/*circle icon thing for the footer*/
+.iconCirc {
+  border: solid;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  text-align: center;
+  align-items: center;
+  top: 40x;
+  transform: translateY(-9px);
+  color: #199cdb;
+}
+
+.h3el {
+  color: #666666;
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/*progress lines settings*/
+.myprogress {
+  background: #199cdb;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 45px;
+  border-radius: 1000px;
+  transform: translateY(-10px);
+}
+
+.Noprogress {
+  background: #d5d5d5;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 45px;
+  border-radius: 1000px;
+  transform: translateY(-10px);
+}
+
+/*project settings*/
+
+.projects-section {
+  width: 100%;
+  padding: 40px 60px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.projects-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  padding-left: 265px;
+  color: #575757;
+}
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: nowrap;
+}
+
+.project-card {
+  flex: 0 0 30%;
+  max-width: 350px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 15px;
+  flex: 1;
+  color: #898989;
+}
+
+.project-title {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px 0;
+  color: #565656;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  column-gap: 30px;
+  row-gap: 5px;
+  font-size: 14px;
+  color: #727272;
+  margin-bottom: 15px;
+}
+
+.project-meta > *:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.project-meta > *:nth-child(2) {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.project-meta > *:nth-child(3) {
+  grid-column: 2;
+  grid-row: 2;
+}

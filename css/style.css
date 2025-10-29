@@ -1,0 +1,242 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* banner img */
+.bannerImage {
+  width: 100%;
+  filter: brightness(60%);
+}
+
+/* small text under main name */
+.bannerSubtitle {
+  padding-top: 20px;
+  transform: translateY(-33px);
+  color: rgba(255, 255, 255, 0.795);
+}
+
+/* blue icon color */
+.Icons {
+  color: rgb(91, 149, 255);
+}
+
+/* hover color for nav link */
+.my-nav a:hover {
+  background-color: rgb(255, 255, 255);
+  color: rgb(52, 123, 255);
+}
+
+/* card title text */
+.mycard-title {
+  margin: 20;
+  padding: 0;
+  font-weight: 300;
+  color: #515151;
+}
+
+/* date text inside card */
+.mycard-date {
+  margin-top: 0%;
+  font-size: 14px;
+  color: rgb(173, 173, 173);
+}
+
+/* subtitle text inside card */
+.mycard-subtitle {
+  font-size: 16px;
+  color: #666666;
+  margin-bottom: 6px;
+  font-weight: 200;
+}
+
+/* big empty space */
+.hugeSpace {
+  margin-bottom: 200px;
+}
+
+/* input box area */
+.email-container,
+.info-container {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* email input style */
+#email-input {
+  padding: 8px 8px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 250px;
+  margin-bottom: 10px;
+}
+
+/* button for email form */
+#email-form button {
+  margin-bottom: 5px;
+  background-color: #199cdb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* hover for email button */
+#email-form button:hover {
+  background-color: #147aaf;
+}
+
+/* error text */
+.error {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* hide element */
+.hide {
+  display: none;
+}
+
+/* small card icon */
+.cardIcon {
+  margin-left: 44px;
+  font-size: 40px;
+}
+
+/* big card icon */
+.card-Icon {
+  margin-left: 100px;
+  font-size: 40px;
+}
+
+/* short card height */
+.small-card {
+  height: 140px;
+}
+
+/* medium card height */
+.big-down-card {
+  height: 300px;
+}
+
+/* tall card height */
+.big-card {
+  height: 590px;
+}
+
+/* space below each card */
+.mycardSpace {
+  margin-bottom: 30px;
+}
+
+/* small space below card */
+.downCardSpace {
+  margin-bottom: 8px;
+}
+
+/* card hidden details */
+.card-details {
+  display: none;
+  transition: all 0.3s ease;
+}
+
+/* yellow toggle button */
+.card-toggle-btn {
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  background-color: #ffc72c;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 11px;
+}
+
+/* darker yellow hover */
+.card-toggle-btn:hover {
+  background-color: #e6a027;
+}
+
+/* show details when expanded */
+.mycard.expanded .card-details {
+  display: block;
+}
+
+/* page footer */
+.footer {
+  width: 100%;
+  background: #f7f7f7;
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* footer link container */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+/* footer link style */
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+}
+
+/* footer icon look */
+.social-link i {
+  color: #00aaff;
+  font-size: 30px;
+}
+
+/* hover color for footer link */
+.social-link:hover {
+  color: #00aaff;
+  stroke: #00aaff;
+  fill: #00aaff;
+}
+
+/* small tag style */
+.tag {
+  display: inline-block;
+  background: #00aaff;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+/* info line in footer */
+.info-row1 {
+  border-top: 1px solid #e5e5e5;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+/* bold label for info */
+.info-row1 strong {
+  display: inline-block;
+  width: 80px;
+}
+
+/* link for digital cv */
+.digital-cv-link {
+  text-decoration: none;
+  font-size: 30px;
+  position: fixed;
+  top: 0px;
+  left: 10px;
+  z-index: 100000000000;
+  color: rgb(72, 138, 219);
+}

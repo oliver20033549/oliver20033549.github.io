@@ -1,0 +1,349 @@
+.bannerText {
+  position: absolute;
+  color: rgb(255, 255, 255);
+  font-size: 12px;
+  height: 1000px;
+  width: 100%;
+  text-align: center;
+  top: 55px;
+  pointer-events: none;
+}
+
+.Pages {
+  /*Thông tin và mục tiêu*/
+  line-height: 1.7;
+  font-weight: 300;
+  height: 640px;
+}
+
+.Page-Space {
+  margin-top: 23px;
+}
+
+.PageText {
+  /*Màu của text*/
+  font-size: 13px;
+  color: #595959;
+  width: 93%;
+}
+
+.Page2 {
+  /* Page thông tin cá nhân */
+  padding-top: 10%; /* top padding relative to container height */
+  padding-left: 15%; /* left padding relative to container width */
+  padding-right: 5%; /* right padding relative to container width */
+  line-height: 0.8;
+  background-color: #edebeb;
+  height: 320px;
+}
+
+.Page1 {
+  /* Page nghề nghiệp */
+  padding-top: 10%;
+  padding-left: 15%;
+  padding-right: 10%;
+  background-color: #f7f7f7;
+  height: 320px;
+}
+
+.navImg {
+  display: none;
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  margin: 0, 150px;
+  border: 10px solid white;
+  box-shadow: 0 0 6px 1px rgba(0, 0, 0, 0.111);
+  position: relative;
+  top: -20px; /* moves image up inside container */
+}
+
+.mycards {
+  /*Thẻ kinh ngiệm / học vấn / hoạt động / sở thích / ngôn ngữ / kỹ năng*/
+  display: grid;
+  justify-content: center;
+  transform: translateY(130px);
+  gap: 30px;
+  grid-template-columns: 300px;
+  grid-template-rows: 200px, 1fr;
+}
+
+.mycard {
+  /*thẻ riêng*/
+  border: solid;
+  border-color: rgb(208, 208, 208);
+  padding-top: 25px;
+  padding-left: 25px;
+  padding-right: 14px;
+}
+
+.achievements {
+  background-color: rgb(244, 244, 244);
+  padding: 20px 0 10px; /* Top and bottom spacing */
+  width: 100%; /* full-width background */
+}
+
+.achievementContent {
+  display: grid;
+  justify-content: center; /* centers the grid area itself */
+}
+
+.achievementTitle {
+  grid-column: 1;
+  justify-self: start; /* aligns title with the first column start */
+  margin-bottom: 20px;
+}
+
+.achievementGrid {
+  display: grid;
+  grid-template-columns: 300px;
+  gap: 20px 0;
+  padding-left: 5%;
+  grid-column: 1; /* aligns grid with title automatically */
+}
+
+.achievements h2 {
+  /*Chữ giải thưởng ở trên page*/
+  color: #575757;
+}
+
+.my-card-bottom-line {
+  border-bottom: solid;
+  border-width: 1px;
+  width: 80%;
+  border-color: #d6c08d;
+}
+
+.cert-title {
+  /*Title của giải thưởng*/
+  text-transform: capitalize;
+  font-weight: 400;
+  color: #5a5a5a;
+  margin-bottom: 0px;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cert-text {
+  /*Text của giải thưởng*/
+
+  font-weight: 300;
+  color: #888888;
+  font-size: 14px;
+  margin-bottom: 0;
+  margin-top: 0;
+  padding: 0, 0;
+  line-height: 1.5;
+}
+
+.certImg {
+  /*Hình ảnh giải thưởng*/
+  width: 240px;
+  margin-bottom: 20px;
+}
+
+.certInform {
+  /*Information cho card giải thưởng*/
+  width: 340px;
+  padding-bottom: 42px;
+}
+
+.myhighlight {
+  /*Highlight màu xanh cho năm*/
+  color: #ffffff;
+  background-color: #199cdb;
+  padding: 3px 10px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.mycard-text {
+  /*Text settings cho card dự án*/
+  margin-top: 0;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: gray;
+}
+
+.icons {
+  /*Icon cho dự án*/
+  margin: 0;
+  margin-top: 20px;
+  position: absolute;
+  color: #199cdb;
+
+  display: grid;
+  width: 240px;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+}
+
+/*Icon cho footer*/
+.circleIcon {
+  margin-top: 20px;
+  position: absolute;
+
+  display: grid;
+  width: 240px;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+}
+
+.iconCirc {
+  border: solid;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  text-align: center;
+  align-items: center;
+  top: 40x;
+  transform: translateY(-9px);
+  color: #199cdb;
+}
+
+.h3el {
+  color: #666666;
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/*border màu xanh cho ngôn ngữ và kỹ năng*/
+.myprogress {
+  background: #199cdb;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 45px;
+  border-radius: 1000px;
+  transform: translateY(-10px);
+}
+
+/*border màu xám cho ngôn ngữ và kỹ năng*/
+.Noprogress {
+  background: #d5d5d5;
+  display: inline-block;
+  height: 2px;
+  margin-right: 10px;
+  width: 45px;
+  border-radius: 1000px;
+  transform: translateY(-10px);
+}
+
+/* Style navigation bar */
+.my-nav {
+  padding-left: 84px;
+  display: block;
+  height: 160px;
+  width: 100px;
+}
+.my-nav a {
+  text-transform: uppercase;
+  width: 150px;
+  float: left;
+  color: #000000;
+  text-align: left;
+  padding: 10px 16px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+a i {
+  /*màu link của footer*/
+  color: rgb(91, 149, 255);
+}
+
+.navText {
+  /*Chũ cho nav bar*/
+  transform: translateY(-16px);
+  font-weight: 400;
+  font-size: 30px;
+  color: #2f2f2f;
+}
+
+.navSub {
+  /*Subtitle cho nav bar*/
+  transform: translateY(-38px);
+  font-weight: 400;
+  font-size: 13px;
+  text-align: center;
+  color: #adadad;
+}
+
+/*General elements*/
+h2 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: 45px;
+  font-weight: 200;
+}
+
+p {
+  font-size: 15px;
+}
+
+/*Dự án*/
+.projects-section {
+  width: 100%;
+  padding: 40px 60px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.projects-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #575757;
+}
+
+.projects-container {
+  display: flex;
+  flex-direction: column; /* stack cards vertically */
+  align-items: center; /* center them horizontally */
+  gap: 40px;
+}
+
+.project-card {
+  flex: 0 0 30%;
+  max-width: 350px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 15px;
+  flex: 1;
+  color: #898989;
+}
+
+.project-title {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px 0;
+  color: #565656;
+}
+
+.project-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #727272;
+  margin-bottom: 15px;
+}

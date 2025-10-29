@@ -1,0 +1,17 @@
+/* Laptop adjustments */
+.grid-container {
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+/*changing paddings and font sizes*/
+.card {
+  padding: 25px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+p {
+  font-size: 11px;
+}
